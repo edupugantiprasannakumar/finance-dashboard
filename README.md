@@ -69,20 +69,18 @@ The app uses **mock/static data** and supports **role-based UI** with dark mode.
 **Screenshots:**  
 
 **Light Mode:**  
-![Dashboard Light](./screenshots/dashboard-light.png)  
-![Transactions Light](./screenshots/transactions-light.png)  
-![Insights Light](./screenshots/insights-light.png)  
+![Dashboard Light](./src/assets/screenshots/dashboard-light.png)  
+![Transactions Light](./src/assets/screenshots/transactions-light.png)  
+![Insights Light](./src/assets/screenshots/insights-light.png)  
 
 **Dark Mode:**  
-![Dashboard Dark](./screenshots/dashboard-dark.png)  
-![Transactions Dark](./screenshots/transactions-dark.png)  
-![Insights Dark](./screenshots/insights-dark.png)  
-
-> ⚠️ Replace the screenshot paths with actual images from your project before submission.
+![Dashboard Dark](./src/assets/screenshots/dashboard-dark.png)  
+![Transactions Dark](./src/assets/screenshots/transactions-dark.png)  
+![Insights Dark](./src/assets/screenshots/insights-dark.png)  
 
 ---
 
 ## 🚀 Setup Instructions
 1. Clone the repository:
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/edupugantiprasannakumar/finance-dashboard.git
